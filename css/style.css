@@ -1,0 +1,188 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+   font-family: "Hind Siliguri", sans-serif;
+}
+
+.container {
+  max-width: 1200px;
+  width: 100%;
+  margin: auto;
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+.site-header {
+  padding-top: 30px;
+  margin-bottom: 106px ;
+}
+
+.site-header-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.site-header-list {
+  display: flex;
+  gap: 40px;
+  list-style: none;
+}
+
+.site-header-link {
+  text-decoration: none;
+  color: black;
+}
+
+.site-header-btn {
+  padding: 15px 18px;
+  background-color: white;
+  border: 1px solid #ff7235;
+  color: #ff7235;
+  border-radius: 8px;
+}
+
+.hero-info {
+  width: 540px;
+  margin-bottom: 20px;
+}
+
+.hero-wrapper {
+  display: flex;
+  justify-content: space-between;
+}
+
+.hero-img img {
+  width: 100%;
+}
+.hero-info-title {
+  font-weight: 700;
+  font-size: 96px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  margin-bottom: 20px;
+}
+
+.hero-info-deck {
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #bdbdbd;
+  margin-bottom: 40px;
+}
+
+.hero-info-download {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.hero-info-btn {
+  padding: 18px 24px;
+  background-color: #ff7235;
+  color: white;
+  border-radius: 8px;
+  border: none;
+}
+
+.hero-info-link {
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #bdbdbd;
+  text-decoration: none;
+}
+
+
+
+
+
+.product-info {
+  align-items: center;
+  display: flex;
+}
+
+.product-info-title {
+font-weight: 700;
+font-size: 96px;
+line-height: 100%;
+letter-spacing: 0%;
+width: 730px;
+}
+
+.product-info-deck {
+font-weight: 400;
+font-size: 24px;
+line-height: 40px;
+letter-spacing: 0%;
+color: #BDBDBD;
+width: 380px;
+}
+
+
+.hero-info-card {
+  width: 1110;
+height: 350;
+top: 411px;
+left: 165px;
+opacity: 1;
+display: flex;
+gap: 30px;
+}
+
+.hero-info-card01 {
+  width: 350;
+height: 350;
+top: 411px;
+left: 165px;
+
+opacity: 1;
+border: 1px solid ;
+}
+
+
+@media only screen and (max-width: 1100px) {
+  .hero-info-title {
+    font-size: 80px;
+  }
+}
+
+@media only screen and (max-width: 934px) {
+  .hero-info-title {
+    font-size: 70px;
+  }
+}
+
+@media only screen and (max-width: 870px) {
+  .hero-wrapper {
+    display: flex;
+    flex-direction: column;
+  }
+  .hero-info {
+    width: 100%;
+    margin-bottom: 30px;
+  }
+
+  .site-header{
+    margin-bottom: 50px;
+  }
+}
+
+@media only screen and (max-width: 700px) {
+  .site-header-nav {
+    display: none;
+  }
+
+  .hero-info-title{
+    font-size: 50px;
+  }
+}
+
+@media only screen and (max-width: 700px) {
+  .site-header-nav {
+    display: none;
+  }
+}
